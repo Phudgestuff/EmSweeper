@@ -1,0 +1,96 @@
+:root {
+    --primary-color: #252733;
+    --secondary-color: #2f3240;
+    --third-color: #464a5e;
+}
+
+@font-face {
+    font-family: protest;
+    src: url("fonts/ProtestStrike-Regular.ttf") format("truetype");
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--primary-color);
+    font-family: protest;
+    color: white;
+}
+
+nav {
+    margin: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+}
+
+nav * {
+    margin: 0;
+}
+
+nav p {
+    font-family: protest;
+    font-size: 50px;
+    pointer-events: none;
+    color: white;
+}
+
+.game-select {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 12px;
+}
+
+.difficulty-select, .start-game {
+    color: white;
+    font-family: protest;
+    font-size: 30px;
+    text-align: center;
+    background-color: var(--secondary-color);
+    border: none;
+    padding: 5px;
+}
+
+.start-game {
+    cursor: pointer;
+}
+
+.start-game:hover {
+    background-color: var(--third-color);
+}
+
+.start-game:active {
+    background-color: var(--secondary-color);
+}
+
+.game-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-area {
+    display: grid;
+    gap: 2px;
+}
+
+.square {
+    background-color: var(--third-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.square:hover {
+    background-color: var(--secondary-color);
+}
